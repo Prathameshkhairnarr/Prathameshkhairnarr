@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 255" width="480" height="255" font-family="Arial, sans-serif" fill="#eff6ff">
+<title>DESKSHWETA</title>
+<style>
+.m{font-family:Consolas,monospace;letter-spacing:2px}
+@keyframes drift{50%{transform:translateY(-12px)}}.float{animation:drift 5s ease-in-out infinite}
+@keyframes glow{50%{opacity:.24}}.pulse{animation:glow 3s ease-in-out infinite}
+@keyframes run{to{stroke-dashoffset:-600}}.data{stroke-dasharray:54 546;animation:run 4s linear infinite}
+@keyframes wave{0%,100%{transform:scaleY(.23)}35%{transform:scaleY(1)}75%{transform:scaleY(.45)}}.bar{animation:wave 1.65s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="ice"><stop stop-color="#53f7dd"/><stop offset=".55" stop-color="#74bfff"/><stop offset="1" stop-color="#af89ff"/></linearGradient>
+<linearGradient id="plate" x2="100%" y2="40%"><stop stop-color="#244776"/><stop offset="1" stop-color="#191837"/></linearGradient>
+<radialGradient id="bg" cx="76%" cy="45%" r="72%"><stop stop-color="#213c67"/><stop offset=".58" stop-color="#101932"/><stop offset="1" stop-color="#080f21"/></radialGradient>
+<pattern id="dot" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#97d6ff" opacity=".16"/></pattern>
+<filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="100%" height="100%" rx="22" fill="url(#bg)"/><rect width="100%" height="100%" rx="22" fill="url(#dot)"/>
+<g transform="translate(240 88)"><rect class="bar" x="-183" y="-12" width="7" height="24" rx="3.5" fill="#54e7d3" style="animation-delay:-0s"/>
+<rect class="bar" x="-171" y="-29" width="7" height="58" rx="3.5" fill="#54e7d3" style="animation-delay:-1.5s"/>
+<rect class="bar" x="-159" y="-46" width="7" height="92" rx="3.5" fill="#54e7d3" style="animation-delay:-0.1s"/>
+<rect class="bar" x="-147" y="-63" width="7" height="126" rx="3.5" fill="#54e7d3" style="animation-delay:-1.6s"/>
+<rect class="bar" x="-135" y="-27" width="7" height="54" rx="3.5" fill="#54e7d3" style="animation-delay:-0.2s"/>
+<rect class="bar" x="-123" y="-44" width="7" height="88" rx="3.5" fill="#54e7d3" style="animation-delay:-1.7s"/>
+<rect class="bar" x="-111" y="-61" width="7" height="122" rx="3.5" fill="#54e7d3" style="animation-delay:-0.3s"/>
+<rect class="bar" x="-99" y="-25" width="7" height="50" rx="3.5" fill="#54e7d3" style="animation-delay:-1.8s"/>
+<rect class="bar" x="-87" y="-42" width="7" height="84" rx="3.5" fill="#54e7d3" style="animation-delay:-0.4s"/>
+<rect class="bar" x="-75" y="-59" width="7" height="118" rx="3.5" fill="#54e7d3" style="animation-delay:-1.9s"/>
+<rect class="bar" x="-63" y="-23" width="7" height="46" rx="3.5" fill="#54e7d3" style="animation-delay:-0.5s"/>
+<rect class="bar" x="-51" y="-40" width="7" height="80" rx="3.5" fill="#73b8ff" style="animation-delay:-2s"/>
+<rect class="bar" x="-39" y="-57" width="7" height="114" rx="3.5" fill="#73b8ff" style="animation-delay:-0.6s"/>
+<rect class="bar" x="-27" y="-21" width="7" height="42" rx="3.5" fill="#73b8ff" style="animation-delay:-2.1s"/>
+<rect class="bar" x="-15" y="-38" width="7" height="76" rx="3.5" fill="#73b8ff" style="animation-delay:-0.7s"/>
+<rect class="bar" x="-3" y="-55" width="7" height="110" rx="3.5" fill="#73b8ff" style="animation-delay:-2.2s"/>
+<rect class="bar" x="9" y="-19" width="7" height="38" rx="3.5" fill="#73b8ff" style="animation-delay:-0.8s"/>
+<rect class="bar" x="21" y="-36" width="7" height="72" rx="3.5" fill="#73b8ff" style="animation-delay:-2.3s"/>
+<rect class="bar" x="33" y="-53" width="7" height="106" rx="3.5" fill="#73b8ff" style="animation-delay:-0.9s"/>
+<rect class="bar" x="45" y="-17" width="7" height="34" rx="3.5" fill="#73b8ff" style="animation-delay:-2.4s"/>
+<rect class="bar" x="57" y="-34" width="7" height="68" rx="3.5" fill="#73b8ff" style="animation-delay:-1s"/>
+<rect class="bar" x="69" y="-51" width="7" height="102" rx="3.5" fill="#73b8ff" style="animation-delay:-2.5s"/>
+<rect class="bar" x="81" y="-15" width="7" height="30" rx="3.5" fill="#b19aff" style="animation-delay:-1.1s"/>
+<rect class="bar" x="93" y="-32" width="7" height="64" rx="3.5" fill="#b19aff" style="animation-delay:-2.6s"/>
+<rect class="bar" x="105" y="-49" width="7" height="98" rx="3.5" fill="#b19aff" style="animation-delay:-1.2s"/>
+<rect class="bar" x="117" y="-13" width="7" height="26" rx="3.5" fill="#b19aff" style="animation-delay:-2.7s"/>
+<rect class="bar" x="129" y="-30" width="7" height="60" rx="3.5" fill="#b19aff" style="animation-delay:-1.3s"/>
+<rect class="bar" x="141" y="-47" width="7" height="94" rx="3.5" fill="#b19aff" style="animation-delay:-2.8s"/>
+<rect class="bar" x="153" y="-64" width="7" height="128" rx="3.5" fill="#b19aff" style="animation-delay:-1.4s"/>
+<rect class="bar" x="165" y="-28" width="7" height="56" rx="3.5" fill="#b19aff" style="animation-delay:-0s"/>
+<rect class="bar" x="177" y="-45" width="7" height="90" rx="3.5" fill="#b19aff" style="animation-delay:-1.5s"/></g><g text-anchor="middle"><text x="240" y="195" font-weight="700" font-size="33">DESKSHWETA</text><text x="240" y="231" font-size="21" fill="#a7d4fb">Hindi + English voice assistant</text></g>
+</svg>

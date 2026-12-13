@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 255" width="480" height="255" font-family="Arial, sans-serif" fill="#eff6ff">
+<title>MindBridge</title>
+<style>
+.m{font-family:Consolas,monospace;letter-spacing:2px}
+@keyframes drift{50%{transform:translateY(-12px)}}.float{animation:drift 5s ease-in-out infinite}
+@keyframes glow{50%{opacity:.24}}.pulse{animation:glow 3s ease-in-out infinite}
+@keyframes run{to{stroke-dashoffset:-600}}.data{stroke-dasharray:54 546;animation:run 4s linear infinite}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="ice"><stop stop-color="#53f7dd"/><stop offset=".55" stop-color="#74bfff"/><stop offset="1" stop-color="#af89ff"/></linearGradient>
+<linearGradient id="plate" x2="100%" y2="40%"><stop stop-color="#244776"/><stop offset="1" stop-color="#191837"/></linearGradient>
+<radialGradient id="bg" cx="76%" cy="45%" r="72%"><stop stop-color="#213c67"/><stop offset=".58" stop-color="#101932"/><stop offset="1" stop-color="#080f21"/></radialGradient>
+<pattern id="dot" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#97d6ff" opacity=".16"/></pattern>
+<filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="100%" height="100%" rx="22" fill="url(#bg)"/><rect width="100%" height="100%" rx="22" fill="url(#dot)"/>
+<g transform="translate(240 88)"><g transform="scale(1 .48) rotate(0)"><path d="M0 0H130" stroke="#466ba3" stroke-width="4"/><path d="M0 0H130" class="data" style="animation-delay:-0s" stroke="#73ffec" stroke-width="6"/></g>
+<g transform="scale(1 .48) rotate(60)"><path d="M0 0H130" stroke="#466ba3" stroke-width="4"/><path d="M0 0H130" class="data" style="animation-delay:-0.6s" stroke="#73ffec" stroke-width="6"/></g>
+<g transform="scale(1 .48) rotate(120)"><path d="M0 0H130" stroke="#466ba3" stroke-width="4"/><path d="M0 0H130" class="data" style="animation-delay:-1.2s" stroke="#73ffec" stroke-width="6"/></g>
+<g transform="scale(1 .48) rotate(180)"><path d="M0 0H130" stroke="#466ba3" stroke-width="4"/><path d="M0 0H130" class="data" style="animation-delay:-1.7999999999999998s" stroke="#73ffec" stroke-width="6"/></g>
+<g transform="scale(1 .48) rotate(240)"><path d="M0 0H130" stroke="#466ba3" stroke-width="4"/><path d="M0 0H130" class="data" style="animation-delay:-2.4s" stroke="#73ffec" stroke-width="6"/></g>
+<g transform="scale(1 .48) rotate(300)"><path d="M0 0H130" stroke="#466ba3" stroke-width="4"/><path d="M0 0H130" class="data" style="animation-delay:-3s" stroke="#73ffec" stroke-width="6"/></g><circle cx="130" cy="0" r="11" fill="#97afff" class="pulse" style="animation-delay:-0s"/>
+<circle cx="65.00000000000001" cy="54.03998519614897" r="11" fill="#97afff" class="pulse" style="animation-delay:-0.4s"/>
+<circle cx="-64.99999999999997" cy="54.039985196148976" r="11" fill="#97afff" class="pulse" style="animation-delay:-0.8s"/>
+<circle cx="-130" cy="7.641796026679484e-15" r="11" fill="#97afff" class="pulse" style="animation-delay:-1.2000000000000002s"/>
+<circle cx="-65.00000000000006" cy="-54.039985196148955" r="11" fill="#97afff" class="pulse" style="animation-delay:-1.6s"/>
+<circle cx="65.00000000000001" cy="-54.03998519614897" r="11" fill="#97afff" class="pulse" style="animation-delay:-2s"/><circle r="33" fill="#163456" stroke="#51edce" stroke-width="3"/><circle class="pulse" r="16" fill="#55e6cf"/></g><g text-anchor="middle"><text x="240" y="195" font-weight="700" font-size="33">MindBridge</text><text x="240" y="231" font-size="21" fill="#a7d4fb">Multi-agent support routing</text></g>
+</svg>

@@ -10,7 +10,7 @@
 
 <!-- Open to work -->
 <a href="mailto:yoursprathamesh8374@gmail.com?subject=Cloud%20role%20for%20Prathamesh%20Khairnar">
-<img src="./assets/open-to-work.svg" width="100%" alt="Open to work: fresher Cloud / DevOps roles"/>
+<img src="./assets/hire.svg" width="100%" alt="Open to work: entry-level cloud roles"/>
 </a>
 
 <div align="center">
@@ -18,36 +18,22 @@
 </div>
 
 <p align="center">
-<a href="mailto:yoursprathamesh8374@gmail.com?subject=Cloud%20role%20for%20Prathamesh%20Khairnar"><img src="https://img.shields.io/badge/Hire%20me-3FB950?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Hire me"/></a>
+<a href="mailto:yoursprathamesh8374@gmail.com?subject=Cloud%20role%20for%20Prathamesh%20Khairnar"><img src="https://img.shields.io/badge/Email%20me-3FB950?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Hire me"/></a>
 <a href="https://www.linkedin.com/in/prathamesh-khairnar-1aa487269"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://prathameshkhairnarportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://x.com/Pratham_RKH"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 <img src="https://komarev.com/ghpvc/?username=Prathameshkhairnarr&style=for-the-badge&color=7aa2f7&labelColor=1a1b27&label=views" alt="views"/>
 </p>
 
-<img src="./assets/highlights.svg" width="100%" alt="AWS hands-on, Linux and CCNA training, Google Cloud Arcade Facilitator, Faraway Hackathon Round 2"/>
+<p align="center">I’m a B.Tech computer science student in Nashik. I build serverless applications on AWS and work on voice assistants and multi-agent systems.</p>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="34" alt=""/> Why hire me</h2>
+<a href="https://github.com/Prathameshkhairnarr/ResQGrid"><img src="./assets/regions.svg" width="100%" alt="ResQGrid — Mumbai created a test SOS with HTTP 201 and Singapore returned it with HTTP 200"/></a>
 
-<table align="center" width="100%">
-<tr>
-<td width="33%" valign="top" align="center">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Cloud.png" width="56" alt=""/>
-<h3>Cloud-first<br>fresher</h3>
-<p align="left">Hands-on with <b>AWS core services</b>: EC2, IAM, S3, VPC, CloudFront and CloudWatch. I launch Linux instances, set up IAM roles and policies, and lock things down with security groups.</p>
-</td>
-<td width="33%" valign="top" align="center">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="56" alt=""/>
-<h3>Strong Linux &amp;<br>networking base</h3>
-<p align="left">Completed <b>Linux (RHEL)</b> and <b>CCNA</b> training courses at SevenMentor: CLI, users and permissions, services, IP addressing, subnets and routing basics.</p>
-</td>
-<td width="33%" valign="top" align="center">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="56" alt=""/>
-<h3>I build real<br>AI products</h3>
-<p align="left">Voice agents, multi-agent systems and computer vision apps, built end to end: frontend, <b>FastAPI</b> backend, database and deployment.</p>
-</td>
-</tr>
-</table>
+### [ResQGrid](https://github.com/Prathameshkhairnarr/ResQGrid) · Multi-region disaster response
+
+I sent a test SOS for Pune through an IAM-protected API in Mumbai. After DynamoDB Global Tables replicated it, I retrieved the same ID through a Lambda function in Singapore and found it again using the city filter.
+
+**[View the AWS test](https://github.com/Prathameshkhairnarr/ResQGrid#verified-aws-run) · [Explore the architecture](https://github.com/Prathameshkhairnarr/ResQGrid#architecture) · [Try the offline demo](https://github.com/Prathameshkhairnarr/ResQGrid#try-the-demo)**
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -55,9 +41,9 @@
 <tr>
 <td width="55%" valign="top">
 
-<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" alt=""/> About me</h2>
+<h2>About me</h2>
 
-I'm a **B.Tech CSE student** at Sandip University, Nashik, building my career in **Cloud Computing with AWS**.
+I'm a **B.Tech CSE student** at Sandip University, Nashik, building my career in **AWS cloud engineering**.
 
 - ☁️ **Learning:** AWS Cloud Computing at SevenMentor (in progress)
 - 🐧 **Completed:** Linux (RHEL) and CCNA training courses
@@ -73,28 +59,47 @@ I'm a **B.Tech CSE student** at Sandip University, Nashik, building my career in
 </tr>
 </table>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="34" alt=""/> How I deploy on AWS</h2>
 
-<img src="./assets/cloud-architecture.svg" width="100%" alt="My AWS practice architecture: CloudFront, S3, EC2 in a VPC, IAM role, CloudWatch"/>
+<img src="./assets/highlights.svg" width="100%" alt="AWS labs, Linux and CCNA training, Google Cloud Arcade Facilitator and Faraway Hackathon Round 2"/>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+### AWS practice lab
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="34" alt=""/> Featured projects</h2>
+I launch Linux instances in a VPC, configure security groups and IAM roles, and check logs in CloudWatch. I also use S3 and CloudFront for content delivery.
 
-| | Project | What it is | Stack |
-|:-:|:--|:--|:--|
-| 🤖 | [**DESKSHWETA**](https://github.com/Prathameshkhairnarr/DESKSHWETA) | Hindi/English desktop voice assistant with a 3D VRM avatar and multi-provider AI failover (Groq → Gemini → GitHub Models) | Python · Gemini · Edge-TTS · Playwright |
-| 🛡️ | [**ElderCare AI**](https://github.com/Prathameshkhairnarr/ElderCareAI) | Voice-first safety platform for seniors with SMS scam detection (XGBoost + TF-IDF, 0–100 risk score) | Flutter · FastAPI · Firebase · PostgreSQL |
-| 🚨 | **Rakshika** | Hindi/Hinglish emergency voice agent reachable over phone (LiveKit SIP) with weather, earthquake and hospital APIs | Python · LiveKit · Gemini · Deepgram |
-| 🧠 | [**MindBridge**](https://github.com/Prathameshkhairnarr/mind-bridge) · [live](https://mind-bridge-smoky.vercel.app) | Three-tier multi-agent system for detection, support and resource routing | React · FastAPI · LLMs · AI Agents |
+<img src="./assets/cloud-architecture.svg" width="100%" alt="AWS practice architecture with CloudFront, S3, EC2 in a VPC, IAM and CloudWatch"/>
+
+### AI projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Prathameshkhairnarr/DESKSHWETA"><img width="100%" src="./assets/voice.svg" alt="DESKSHWETA voice assistant"/></a>
+<p>My desktop assistant speaks Hindi and English through a 3D avatar. It switches between Groq, Gemini and GitHub Models if a provider fails.</p>
+<sub>Python · Gemini · Edge-TTS · Playwright</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Prathameshkhairnarr/ElderCareAI"><img width="100%" src="./assets/safety.svg" alt="ElderCare AI scam detection"/></a>
+<p>I built a voice interface for seniors and an SMS scam detector that scores messages from 0 to 100 using TF-IDF and XGBoost.</p>
+<sub>Flutter · FastAPI · Firebase · PostgreSQL</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Prathameshkhairnarr/mind-bridge"><img width="100%" src="./assets/agents.svg" alt="MindBridge multi-agent system"/></a>
+<p>I led the MindBridge team to Round 2 of the Faraway International Hackathon. Three agents handle detection, support and resource routing.</p>
+<sub>React · FastAPI · LLMs · <a href="https://mind-bridge-smoky.vercel.app">Live demo</a></sub>
+</td>
+</tr>
+</table>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
-<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="34" alt=""/> Toolbelt</h2>
+<h2>Tools I use</h2>
 
 <p><b>☁️ Cloud &amp; Infra</b></p>
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS"/>
+<img src="https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge" alt="Lambda"/>
+<img src="https://img.shields.io/badge/DynamoDB-334DB9?style=for-the-badge" alt="DynamoDB"/>
+<img src="https://img.shields.io/badge/API_Gateway-7946BD?style=for-the-badge" alt="API Gateway"/>
 <img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" alt="EC2"/>
 <img src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="S3"/>
 <img src="https://img.shields.io/badge/IAM-DD344C?style=for-the-badge&logo=amazoniam&logoColor=white" alt="IAM"/>
@@ -136,7 +141,7 @@ I'm a **B.Tech CSE student** at Sandip University, Nashik, building my career in
 </table>
 
 <div align="center">
-<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="34" alt=""/> GitHub activity</h2>
+<h2>GitHub activity</h2>
 
 <img src="https://streak-stats.demolab.com?user=Prathameshkhairnarr&hide_border=true&background=0D1117&stroke=30363D&ring=3FB950&fire=3FB950&currStreakNum=FFFFFF&currStreakLabel=3FB950&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&border_radius=10" width="90%" alt="GitHub streak"/>
 
@@ -146,5 +151,5 @@ I'm a **B.Tech CSE student** at Sandip University, Nashik, building my career in
 <!-- Footer -->
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1b2b55,100:7aa2f7&height=110&section=footer" width="100%"/>
-<p><b>Hiring a fresher for Cloud / DevOps? <a href="mailto:yoursprathamesh8374@gmail.com?subject=Cloud%20role%20for%20Prathamesh%20Khairnar">Let's talk.</a></b></p>
+<p><b>Hiring for an entry-level cloud role? <a href="mailto:yoursprathamesh8374@gmail.com?subject=Cloud%20role%20for%20Prathamesh%20Khairnar">Let's talk.</a></b></p>
 </div>

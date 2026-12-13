@@ -1,28 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Prathamesh Khairnar. Aspiring Cloud Engineer: AWS, Linux, Networking and AI products.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" font-family="Arial, sans-serif" fill="#eff6ff">
+<title>Prathamesh Khairnar | Aspiring cloud engineer in Nashik, India</title>
 <style>
-.drift{animation:dr 40s linear infinite} @keyframes dr{from{transform:translateX(-260px)}to{transform:translateX(1260px)}}
-.tw{animation:tw 3.2s ease-in-out infinite} @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
-.scan{animation:s 6s linear infinite} @keyframes s{0%{transform:translateX(-240px)}100%{transform:translateX(1200px)}}
-.f1{animation:f 1s ease-out both} .f2{animation:f 1s .35s ease-out both} .f3{animation:f 1s .7s ease-out both} .f4{animation:f 1s 1.05s ease-out both}
-@keyframes f{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:none}}
-.dash{stroke-dasharray:6 8;animation:da 1.2s linear infinite} @keyframes da{to{stroke-dashoffset:-28}}
-.pulse{transform-box:fill-box;transform-origin:center;animation:p 2.4s ease-in-out infinite} @keyframes p{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
-.cur{animation:c 1s steps(1) infinite} @keyframes c{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.drift,.tw,.scan,.dash,.pulse,.cur{animation:none}}
+.m{font-family:Consolas,monospace;letter-spacing:2px}
+@keyframes drift{50%{transform:translateY(-12px)}}.float{animation:drift 5s ease-in-out infinite}
+@keyframes glow{50%{opacity:.24}}.pulse{animation:glow 3s ease-in-out infinite}
+@keyframes run{to{stroke-dashoffset:-600}}.data{stroke-dasharray:54 546;animation:run 4s linear infinite}
+
+@keyframes rotate{to{transform:rotate(360deg)}}.spin{animation:rotate 17s linear infinite}
+@keyframes lift{50%{transform:translateY(-7px)}}.deck{animation:lift 4s ease-in-out infinite}
+@keyframes particles{to{stroke-dashoffset:-149}}.rise{animation:particles 2.4s linear infinite}
+@keyframes tail{0%,55%,100%{opacity:0}64%{opacity:1}82%{transform:translate(-170px,85px);opacity:0}}.meteor{animation:tail 7s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#101a33"/><stop offset="1" stop-color="#1b2b55"/></linearGradient>
-<linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#7aa2f7"/></linearGradient>
-<linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#7aa2f7" stop-opacity="0"/><stop offset=".5" stop-color="#7aa2f7" stop-opacity=".12"/><stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7aa2f7" stroke-opacity=".06"/></pattern>
-<clipPath id="c"><rect width="1200" height="320" rx="18"/></clipPath></defs>
-<g clip-path="url(#c)">
-<rect width="1200" height="320" fill="url(#bg)"/><rect width="1200" height="320" fill="url(#grid)"/>
-<circle cx="60" cy="120" r="1.4" fill="#fff" class="tw" style="animation-delay:-0.00s"/><circle cx="200" cy="30" r="1.4" fill="#fff" class="tw" style="animation-delay:-0.37s"/><circle cx="330" cy="140" r="1.4" fill="#fff" class="tw" style="animation-delay:-0.74s"/><circle cx="520" cy="20" r="1.4" fill="#fff" class="tw" style="animation-delay:-1.11s"/><circle cx="610" cy="120" r="1.4" fill="#fff" class="tw" style="animation-delay:-1.48s"/><circle cx="880" cy="40" r="1.4" fill="#fff" class="tw" style="animation-delay:-1.85s"/><circle cx="1150" cy="60" r="1.4" fill="#fff" class="tw" style="animation-delay:-2.22s"/><circle cx="1060" cy="20" r="1.4" fill="#fff" class="tw" style="animation-delay:-2.59s"/><circle cx="450" cy="110" r="1.4" fill="#fff" class="tw" style="animation-delay:-2.96s"/><circle cx="150" cy="200" r="1.4" fill="#fff" class="tw" style="animation-delay:-3.33s"/><circle cx="690" cy="260" r="1.4" fill="#fff" class="tw" style="animation-delay:-3.70s"/><circle cx="1180" cy="280" r="1.4" fill="#fff" class="tw" style="animation-delay:-4.07s"/><g class="drift" style="animation-duration:38s;animation-delay:-0s"><path d="M0 22a14 14 0 0 1 14-14 18 18 0 0 1 34-2 13 13 0 0 1 14 16z" transform="translate(80 40) scale(1.3)" fill="#c0caf5" fill-opacity="0.1"/></g><g class="drift" style="animation-duration:46s;animation-delay:-9s"><path d="M0 22a14 14 0 0 1 14-14 18 18 0 0 1 34-2 13 13 0 0 1 14 16z" transform="translate(420 70) scale(0.9)" fill="#c0caf5" fill-opacity="0.08"/></g><g class="drift" style="animation-duration:52s;animation-delay:-18s"><path d="M0 22a14 14 0 0 1 14-14 18 18 0 0 1 34-2 13 13 0 0 1 14 16z" transform="translate(700 30) scale(1.6)" fill="#c0caf5" fill-opacity="0.07"/></g><g class="drift" style="animation-duration:41s;animation-delay:-27s"><path d="M0 22a14 14 0 0 1 14-14 18 18 0 0 1 34-2 13 13 0 0 1 14 16z" transform="translate(980 80) scale(1.0)" fill="#c0caf5" fill-opacity="0.09"/></g>
-<rect class="scan" width="240" height="320" fill="url(#beam)"/>
-<text class="f1" x="60" y="92" font-family="'Fira Code',Consolas,'Courier New',monospace" font-size="16" fill="#FF9900">~/cloud $ whoami<tspan class="cur" fill="#7aa2f7">_</tspan></text>
-<text class="f2" x="58" y="152" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="54" font-weight="800" fill="url(#name)">Prathamesh Khairnar</text>
-<text class="f3" x="60" y="196" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="600" fill="#c0caf5">Aspiring Cloud Engineer · AWS · Linux · Networking</text>
-<text class="f4" x="60" y="232" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="17" fill="#9aa5ce">I build AI products and ship them to the cloud · Nashik, India</text>
-<g class="f4"><path d="M760 200 C820 140 880 140 940 170" fill="none" stroke="#FF9900" stroke-opacity=".35" stroke-width="2" class="dash"/><circle r="4" fill="#FF9900"><animateMotion dur="2.6s" begin="0s" repeatCount="indefinite" path="M760 200 C820 140 880 140 940 170"/></circle><path d="M940 170 C1000 200 1050 190 1110 150" fill="none" stroke="#7aa2f7" stroke-opacity=".35" stroke-width="2" class="dash"/><circle r="4" fill="#7aa2f7"><animateMotion dur="2.6s" begin="0s" repeatCount="indefinite" path="M940 170 C1000 200 1050 190 1110 150"/></circle><path d="M760 200 C850 250 950 260 1040 245" fill="none" stroke="#7aa2f7" stroke-opacity=".35" stroke-width="2" class="dash"/><circle r="4" fill="#7aa2f7"><animateMotion dur="2.6s" begin="0s" repeatCount="indefinite" path="M760 200 C850 250 950 260 1040 245"/></circle><path d="M1040 245 C1080 230 1100 200 1110 150" fill="none" stroke="#FF9900" stroke-opacity=".35" stroke-width="2" class="dash"/><circle r="4" fill="#FF9900"><animateMotion dur="2.6s" begin="0s" repeatCount="indefinite" path="M1040 245 C1080 230 1100 200 1110 150"/></circle><g class="pulse"><circle cx="760" cy="200" r="16" fill="#FF9900" fill-opacity=".15" stroke="#FF9900" stroke-width="2"/><circle cx="760" cy="200" r="5" fill="#FF9900"/></g><text x="760" y="234" text-anchor="middle" font-family="'Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#9aa5ce">EC2</text><g class="pulse"><circle cx="940" cy="170" r="16" fill="#3fb950" fill-opacity=".15" stroke="#3fb950" stroke-width="2"/><circle cx="940" cy="170" r="5" fill="#3fb950"/></g><text x="940" y="204" text-anchor="middle" font-family="'Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#9aa5ce">S3</text><g class="pulse"><circle cx="1110" cy="150" r="16" fill="#a371f7" fill-opacity=".15" stroke="#a371f7" stroke-width="2"/><circle cx="1110" cy="150" r="5" fill="#a371f7"/></g><text x="1110" y="184" text-anchor="middle" font-family="'Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#9aa5ce">CloudFront</text><g class="pulse"><circle cx="1040" cy="245" r="16" fill="#7aa2f7" fill-opacity=".15" stroke="#7aa2f7" stroke-width="2"/><circle cx="1040" cy="245" r="5" fill="#7aa2f7"/></g><text x="1040" y="279" text-anchor="middle" font-family="'Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#9aa5ce">IAM</text></g>
-<rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#7aa2f7" stroke-opacity=".25"/>
-</g></svg>
+<defs>
+<linearGradient id="ice"><stop stop-color="#53f7dd"/><stop offset=".55" stop-color="#74bfff"/><stop offset="1" stop-color="#af89ff"/></linearGradient>
+<linearGradient id="plate" x2="100%" y2="40%"><stop stop-color="#244776"/><stop offset="1" stop-color="#191837"/></linearGradient>
+<radialGradient id="bg" cx="76%" cy="45%" r="72%"><stop stop-color="#213c67"/><stop offset=".58" stop-color="#101932"/><stop offset="1" stop-color="#080f21"/></radialGradient>
+<pattern id="dot" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#97d6ff" opacity=".16"/></pattern>
+<filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="100%" height="100%" rx="22" fill="url(#bg)"/><rect width="100%" height="100%" rx="22" fill="url(#dot)"/>
+
+<circle class="pulse" style="animation-delay:-0s" cx="540" cy="18" r="1" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-0.27s" cx="713" cy="115" r="2" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-0.54s" cx="886" cy="212" r="3" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-0.81s" cx="1059" cy="309" r="1" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-1.08s" cx="587" cy="406" r="2" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-1.35s" cx="760" cy="106" r="3" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-1.62s" cx="933" cy="203" r="1" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-1.8900000000000001s" cx="1106" cy="300" r="2" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-2.16s" cx="634" cy="397" r="3" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-2.43s" cx="807" cy="97" r="1" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-2.7s" cx="980" cy="194" r="2" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-2.97s" cx="1153" cy="291" r="3" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-3.24s" cx="681" cy="388" r="1" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-3.5100000000000002s" cx="854" cy="88" r="2" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-3.7800000000000002s" cx="1027" cy="185" r="3" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-4.050000000000001s" cx="555" cy="282" r="1" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-4.32s" cx="728" cy="379" r="2" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-4.59s" cx="901" cy="79" r="3" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-4.86s" cx="1074" cy="176" r="1" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-5.130000000000001s" cx="602" cy="273" r="2" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-5.4s" cx="775" cy="370" r="3" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-5.67s" cx="948" cy="70" r="1" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-5.94s" cx="1121" cy="167" r="2" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-6.210000000000001s" cx="649" cy="264" r="3" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-6.48s" cx="822" cy="361" r="1" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-6.75s" cx="995" cy="61" r="2" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-7.0200000000000005s" cx="1168" cy="158" r="3" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-7.290000000000001s" cx="696" cy="255" r="1" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-7.5600000000000005s" cx="869" cy="352" r="2" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-7.83s" cx="1042" cy="52" r="3" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-8.100000000000001s" cx="570" cy="149" r="1" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-8.370000000000001s" cx="743" cy="246" r="2" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-8.64s" cx="916" cy="343" r="3" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-8.91s" cx="1089" cy="43" r="1" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-9.18s" cx="617" cy="140" r="2" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-9.450000000000001s" cx="790" cy="237" r="3" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-9.72s" cx="963" cy="334" r="1" fill="#8ecaff"/>
+<circle class="pulse" style="animation-delay:-9.99s" cx="1136" cy="34" r="2" fill="#8ecaff"/>
+<path class="meteor" d="M830 12l-115 57" stroke="url(#ice)" stroke-width="2" style="animation-delay:-0s"/>
+<path class="meteor" d="M1002 49l-115 57" stroke="url(#ice)" stroke-width="2" style="animation-delay:-2.3s"/>
+<path class="meteor" d="M1174 86l-115 57" stroke="url(#ice)" stroke-width="2" style="animation-delay:-4.6s"/>
+<g fill="none" stroke-width="2" transform="translate(916 247) scale(1 1)"><path d="M0 0l180 -90h58l120 -60" stroke="#375689"/><path d="M0 0l180 -90h58l120 -60" class="data" stroke="#57f6df" style="animation-delay:-0s"/></g>
+<g fill="none" stroke-width="2" transform="translate(916 271) scale(1 1)"><path d="M0 0l180 -90h58l120 -60" stroke="#375689"/><path d="M0 0l180 -90h58l120 -60" class="data" stroke="#57f6df" style="animation-delay:-0.76s"/></g>
+<g fill="none" stroke-width="2" transform="translate(916 295) scale(1 1)"><path d="M0 0l180 -90h58l120 -60" stroke="#375689"/><path d="M0 0l180 -90h58l120 -60" class="data" stroke="#57f6df" style="animation-delay:-1.52s"/></g>
+<g fill="none" stroke-width="2" transform="translate(916 247) scale(-1 1)"><path d="M0 0l180 -90h58l120 -60" stroke="#375689"/><path d="M0 0l180 -90h58l120 -60" class="data" stroke="#57f6df" style="animation-delay:-2.2800000000000002s"/></g>
+<g fill="none" stroke-width="2" transform="translate(916 271) scale(-1 1)"><path d="M0 0l180 -90h58l120 -60" stroke="#375689"/><path d="M0 0l180 -90h58l120 -60" class="data" stroke="#57f6df" style="animation-delay:-3.04s"/></g>
+<g fill="none" stroke-width="2" transform="translate(916 295) scale(-1 1)"><path d="M0 0l180 -90h58l120 -60" stroke="#375689"/><path d="M0 0l180 -90h58l120 -60" class="data" stroke="#57f6df" style="animation-delay:-3.8s"/></g>
+<g transform="translate(916 287)">
+<ellipse rx="240" ry="105" stroke="#4e82ab" stroke-dasharray="2 9" fill="none" stroke-width="2"/>
+<g transform="scale(1 .43)"><circle class="spin" r="231" stroke="#58e9ee" stroke-dasharray="172 553" fill="none" stroke-width="3"/><g class="spin"><circle cx="231" r="7" fill="white"/><circle cx="-231" r="7" fill="#50f9ce"/></g></g>
+<g transform="translate(0 42)"><g class="deck" style="animation-delay:-0s">
+<path d="M-151 0L0 72L151 0v16L0 89l-151-73Z" fill="#08122c" stroke="#5981b7" stroke-width="1.5"/>
+<path d="M0 -72L151 0L0 72L-151 0Z" fill="url(#plate)" stroke="url(#ice)" stroke-width="2"/>
+<path d="M-128 20l54 26" stroke="#5efbe4" stroke-width="4" class="pulse"/>
+<circle cx="84" cy="40" r="2.8" fill="#c2a4ff"/>
+<circle cx="97" cy="34" r="2.8" fill="#c2a4ff"/>
+<circle cx="110" cy="28" r="2.8" fill="#c2a4ff"/>
+<circle cx="123" cy="22" r="2.8" fill="#c2a4ff"/></g></g>
+<g transform="translate(0 8)"><g class="deck" style="animation-delay:-0.48s">
+<path d="M-151 0L0 72L151 0v16L0 89l-151-73Z" fill="#08122c" stroke="#5981b7" stroke-width="1.5"/>
+<path d="M0 -72L151 0L0 72L-151 0Z" fill="url(#plate)" stroke="url(#ice)" stroke-width="2"/>
+<path d="M-128 20l54 26" stroke="#5efbe4" stroke-width="4" class="pulse"/>
+<circle cx="84" cy="40" r="2.8" fill="#c2a4ff"/>
+<circle cx="97" cy="34" r="2.8" fill="#c2a4ff"/>
+<circle cx="110" cy="28" r="2.8" fill="#c2a4ff"/>
+<circle cx="123" cy="22" r="2.8" fill="#c2a4ff"/></g></g>
+<g transform="translate(0 -26)"><g class="deck" style="animation-delay:-0.96s">
+<path d="M-151 0L0 72L151 0v16L0 89l-151-73Z" fill="#08122c" stroke="#5981b7" stroke-width="1.5"/>
+<path d="M0 -72L151 0L0 72L-151 0Z" fill="url(#plate)" stroke="url(#ice)" stroke-width="2"/>
+<path d="M-128 20l54 26" stroke="#5efbe4" stroke-width="4" class="pulse"/>
+<circle cx="84" cy="40" r="2.8" fill="#c2a4ff"/>
+<circle cx="97" cy="34" r="2.8" fill="#c2a4ff"/>
+<circle cx="110" cy="28" r="2.8" fill="#c2a4ff"/>
+<circle cx="123" cy="22" r="2.8" fill="#c2a4ff"/></g></g>
+<path d="M-106 -129L-68 -16L0 15L68 -16L106 -129Z" fill="#60dcff" opacity=".12"/>
+<path class="rise" d="M-76 -15v-100" stroke="#a2efff" stroke-dasharray="9 140" style="animation-delay:-0s"/>
+<path class="rise" d="M-57 -15v-100" stroke="#a2efff" stroke-dasharray="9 140" style="animation-delay:-0.37s"/>
+<path class="rise" d="M-38 -15v-100" stroke="#a2efff" stroke-dasharray="9 140" style="animation-delay:-0.74s"/>
+<path class="rise" d="M-19 -15v-100" stroke="#a2efff" stroke-dasharray="9 140" style="animation-delay:-1.1099999999999999s"/>
+<path class="rise" d="M0 -15v-100" stroke="#a2efff" stroke-dasharray="9 140" style="animation-delay:-1.48s"/>
+<path class="rise" d="M19 -15v-100" stroke="#a2efff" stroke-dasharray="9 140" style="animation-delay:-1.85s"/>
+<path class="rise" d="M38 -15v-100" stroke="#a2efff" stroke-dasharray="9 140" style="animation-delay:-2.2199999999999998s"/>
+<path class="rise" d="M57 -15v-100" stroke="#a2efff" stroke-dasharray="9 140" style="animation-delay:-2.59s"/>
+<path class="rise" d="M76 -15v-100" stroke="#a2efff" stroke-dasharray="9 140" style="animation-delay:-2.96s"/>
+<g transform="translate(0 -139)"><g class="float"><path d="M-87 44a39 39 0 0 1-7-77 62 62 0 0 1 118-19 44 44 0 0 1 60 26 35 35 0 0 1 4 70Z" fill="#288fff" filter="url(#blur)"/><path d="M-87 44a39 39 0 0 1-7-77 62 62 0 0 1 118-19 44 44 0 0 1 60 26 35 35 0 0 1 4 70Z" fill="#123257" stroke="url(#ice)" stroke-width="5"/>
+<path d="M-24 -31l-27 24 27 23m48-47L51 -7 24 23M10 -43L-10 25" stroke="url(#ice)" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>
+<g transform="translate(57 66)">
+<circle class="pulse" r="6" fill="#50e8cf"/><text x="21" y="6" font-size="18" fill="#9adadf" class="m">NASHIK, INDIA  /  CLOUD ENGINEERING</text>
+<text y="105" x="-4" font-size="88" font-weight="bold" letter-spacing="-4">Prathamesh</text>
+<text y="192" x="-4" font-size="88" font-weight="bold" letter-spacing="-4" fill="url(#ice)">Khairnar</text>
+<text y="256" font-size="32" font-weight="bold">Aspiring Cloud Engineer</text>
+<text class="m" y="312" font-size="20" fill="#b6cbe6">AWS  /  LINUX  /  NETWORKING  /  AI</text>
+<path d="M0 335h490" stroke="#214361" stroke-width="3"/><path d="M0 335h490" stroke="url(#ice)" stroke-width="3" class="data"/>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" font-family="Arial, sans-serif" fill="#eff6ff">
+<title>ResQGrid | One SOS, two AWS regions</title>
+<style>
+.m{font-family:Consolas,monospace;letter-spacing:2px}
+@keyframes drift{50%{transform:translateY(-12px)}}.float{animation:drift 5s ease-in-out infinite}
+@keyframes glow{50%{opacity:.24}}.pulse{animation:glow 3s ease-in-out infinite}
+@keyframes run{to{stroke-dashoffset:-600}}.data{stroke-dasharray:54 546;animation:run 4s linear infinite}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="ice"><stop stop-color="#53f7dd"/><stop offset=".55" stop-color="#74bfff"/><stop offset="1" stop-color="#af89ff"/></linearGradient>
+<linearGradient id="plate" x2="100%" y2="40%"><stop stop-color="#244776"/><stop offset="1" stop-color="#191837"/></linearGradient>
+<radialGradient id="bg" cx="76%" cy="45%" r="72%"><stop stop-color="#213c67"/><stop offset=".58" stop-color="#101932"/><stop offset="1" stop-color="#080f21"/></radialGradient>
+<pattern id="dot" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#97d6ff" opacity=".16"/></pattern>
+<filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="100%" height="100%" rx="22" fill="url(#bg)"/><rect width="100%" height="100%" rx="22" fill="url(#dot)"/>
+
+<text x="45" y="57" font-size="18" fill="#ffae78" class="m">FEATURED AWS PROJECT</text>
+<text x="42" y="133" font-size="68" font-weight="bold" letter-spacing="-3">ResQ<tspan fill="#58e7cd">Grid</tspan></text>
+<text x="45" y="182" font-size="26">One SOS. Two regions.</text>
+<text x="45" y="252" font-size="22" fill="#9ad8ff">Explore the repository ↗</text>
+<path d="M574 149Q820 -38 1066 149" fill="none" stroke="#47648a" stroke-width="3" stroke-dasharray="7 7"/>
+<path d="M574 149Q820 -38 1066 149" class="data" stroke="url(#ice)" stroke-width="5" fill="none"/>
+<g transform="translate(574 149)" text-anchor="middle"><circle class="pulse" r="28" fill="none" stroke="#ff9864" stroke-width="3"/><circle r="12" fill="#ff9864"/><text y="69" font-size="28" font-weight="bold">Mumbai</text><text y="106" font-size="21" fill="#ff9864" class="m">POST · 201</text></g><g transform="translate(1066 149)" text-anchor="middle"><circle class="pulse" r="28" fill="none" stroke="#56fddc" stroke-width="3"/><circle r="12" fill="#56fddc"/><text y="69" font-size="28" font-weight="bold">Singapore</text><text y="106" font-size="21" fill="#56fddc" class="m">GET · 200</text></g>
+<g transform="translate(820 146)" text-anchor="middle"><g class="float"><path d="M-42 -25v15a42 11 0 0 0 84 0v-15" transform="translate(0 0)" fill="none" stroke="#90b8ff" stroke-width="3"/>
+<path d="M-42 -9v15a42 11 0 0 0 84 0v-15" transform="translate(0 0)" fill="none" stroke="#90b8ff" stroke-width="3"/>
+<path d="M-42 7v15a42 11 0 0 0 84 0v-15" transform="translate(0 0)" fill="none" stroke="#90b8ff" stroke-width="3"/><ellipse cy="-25" rx="42" ry="11" fill="#324d7c" stroke="#94c5ff" stroke-width="3"/></g><text y="72" font-size="24" fill="#add7ff">DynamoDB</text><text y="105" font-size="21" fill="#a2b5d9">Global Tables</text></g>
+</svg>

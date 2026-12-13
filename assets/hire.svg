@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" font-family="Arial, sans-serif" fill="#eff6ff">
+<title>Open to entry-level AWS cloud opportunities</title>
+<style>
+.m{font-family:Consolas,monospace;letter-spacing:2px}
+@keyframes drift{50%{transform:translateY(-12px)}}.float{animation:drift 5s ease-in-out infinite}
+@keyframes glow{50%{opacity:.24}}.pulse{animation:glow 3s ease-in-out infinite}
+@keyframes run{to{stroke-dashoffset:-600}}.data{stroke-dasharray:54 546;animation:run 4s linear infinite}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="ice"><stop stop-color="#53f7dd"/><stop offset=".55" stop-color="#74bfff"/><stop offset="1" stop-color="#af89ff"/></linearGradient>
+<linearGradient id="plate" x2="100%" y2="40%"><stop stop-color="#244776"/><stop offset="1" stop-color="#191837"/></linearGradient>
+<radialGradient id="bg" cx="76%" cy="45%" r="72%"><stop stop-color="#213c67"/><stop offset=".58" stop-color="#101932"/><stop offset="1" stop-color="#080f21"/></radialGradient>
+<pattern id="dot" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#97d6ff" opacity=".16"/></pattern>
+<filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="100%" height="100%" rx="22" fill="url(#bg)"/><rect width="100%" height="100%" rx="22" fill="url(#dot)"/>
+<circle cx="50" cy="45" r="18" fill="none" stroke="#4cdeb7" stroke-width="3" class="pulse"/><circle cx="50" cy="45" r="8" fill="#56f8ca"/><text x="94" y="55" font-size="29" font-weight="bold">Open to entry-level cloud roles</text><text x="1158" y="55" font-size="27" text-anchor="end" fill="#67ffdc">Email me  ↗</text><path d="M580 45H970" stroke="#31486d" stroke-width="3"/><path class="data" d="M580 45H970" stroke="#83efef" stroke-width="3"/>
+</svg>
